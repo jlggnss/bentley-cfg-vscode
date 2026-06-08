@@ -524,7 +524,6 @@ function evaluateCondition(expr, state, file, line) {
 // ─────────────────────────────────────────────────────────────────────────────
 const DIRECTORY_VARIABLES = new Set([
     "MS_RFDIR",
-    "MS_CELLLIST",
     "MS_DGNLIB",
     "MS_PLOTFILES",
     "MS_PLTCFG",

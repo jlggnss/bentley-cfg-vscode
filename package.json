@@ -25,9 +25,6 @@
     "type": "git",
     "url": "https://github.com/your-org/bentley-cfg-vscode"
   },
-  "activationEvents": [
-    "onLanguage:bentley-cfg"
-  ],
   "main": "./out/extension.js",
   "contributes": {
     "languages": [

@@ -660,7 +660,6 @@ function evaluateCondition(
 
 const DIRECTORY_VARIABLES = new Set([
   "MS_RFDIR",
-  "MS_CELLLIST",
   "MS_DGNLIB",
   "MS_PLOTFILES",
   "MS_PLTCFG",
